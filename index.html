@@ -33,9 +33,19 @@ header {
 }
 
 .logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
     color: #00c8ff;
     font-size: 25px;
     font-weight: bold;
+}
+
+.logo img {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+    border-radius: 10px;
 }
 
 nav a {
@@ -169,7 +179,11 @@ footer a {
 <body>
 
 <header>
-    <div class="logo">✈ AeroInsight AI</div>
+    <div class="logo">
+        <img src="aeroinsight-logo.png"
+             alt="AeroInsight AI Logo">
+        <span>AeroInsight AI</span>
+    </div>
 
     <nav>
         <a href="#about">About</a>
