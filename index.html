@@ -1,17 +1,26 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>AeroInsight AI | Intelligent Data Analyst</title>
+
 <link rel="icon" type="image/png" href="aeroinsight-logo.png">
+
 <meta name="description"
 content="AeroInsight AI is an intelligent data analytics assistant supporting SQL, Excel, Python, Power BI, visualization, and reporting.">
 
 <style>
+
 * {
     box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
 }
 
 body {
@@ -22,9 +31,11 @@ body {
     line-height: 1.6;
 }
 
+/* HEADER */
+
 header {
     background: #0d2038;
-    padding: 22px 8%;
+    padding: 18px 8%;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -48,9 +59,14 @@ header {
     border-radius: 10px;
 }
 
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
 nav a {
     color: white;
-    margin-left: 20px;
     text-decoration: none;
 }
 
@@ -58,13 +74,15 @@ nav a:hover {
     color: #00c8ff;
 }
 
+/* HOMEPAGE */
+
 .hero {
     text-align: center;
     padding: 100px 20px;
     background:
         linear-gradient(
-            rgba(4, 12, 30, 0.65),
-            rgba(4, 12, 30, 0.85)
+            rgba(4,12,30,0.65),
+            rgba(4,12,30,0.85)
         ),
         url("aeroinsight-background.png")
         center / cover no-repeat;
@@ -75,11 +93,17 @@ nav a:hover {
     color: #00c8ff;
 }
 
+.hero h2 {
+    color: #00c8ff;
+}
+
 .hero p {
     font-size: 19px;
     max-width: 750px;
     margin: 20px auto;
 }
+
+/* BUTTONS */
 
 .button {
     display: inline-block;
@@ -96,6 +120,8 @@ nav a:hover {
     background: #009fe3;
 }
 
+/* GENERAL SECTIONS */
+
 section {
     padding: 65px 8%;
 }
@@ -106,9 +132,30 @@ h2 {
     margin-bottom: 35px;
 }
 
+/* ABOUT */
+
+.about {
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+}
+
+.section-image {
+    display: block;
+    width: 100%;
+    max-width: 1000px;
+    height: auto;
+    margin: 35px auto;
+    border-radius: 14px;
+    border: 1px solid #214667;
+}
+
+/* FEATURES */
+
 .features {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    grid-template-columns:
+        repeat(auto-fit, minmax(230px, 1fr));
     gap: 22px;
 }
 
@@ -123,11 +170,7 @@ h2 {
     color: #00c8ff;
 }
 
-.about {
-    max-width: 850px;
-    margin: auto;
-    text-align: center;
-}
+/* AI CHAT */
 
 .chat-container {
     max-width: 1050px;
@@ -145,6 +188,8 @@ h2 {
     background: white;
 }
 
+/* FOOTER */
+
 footer {
     text-align: center;
     background: #06101e;
@@ -156,13 +201,35 @@ footer a {
     color: #00c8ff;
 }
 
+/* MOBILE DESIGN */
+
 @media (max-width: 600px) {
-    .hero h1 {
-        font-size: 32px;
+
+    header {
+        justify-content: center;
+        text-align: center;
     }
 
-    nav a {
-        margin: 8px;
+    .logo {
+        font-size: 21px;
+    }
+
+    .logo img {
+        width: 42px;
+        height: 42px;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero {
+        padding: 70px 20px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
     }
 
     section {
@@ -172,17 +239,27 @@ footer a {
     .chat-container iframe {
         height: 550px;
     }
+
 }
+
 </style>
+
 </head>
 
 <body>
 
+<!-- WEBSITE HEADER -->
+
 <header>
+
     <div class="logo">
-        <img src="aeroinsight-logo.png"
-             alt="AeroInsight AI Logo">
+
+        <img
+            src="aeroinsight-logo.png"
+            alt="AeroInsight AI Logo">
+
         <span>AeroInsight AI</span>
+
     </div>
 
     <nav>
@@ -191,7 +268,11 @@ footer a {
         <a href="#chat">AI Agent</a>
         <a href="#developer">Developer</a>
     </nav>
+
 </header>
+
+
+<!-- HOMEPAGE -->
 
 <div class="hero">
 
@@ -202,194 +283,239 @@ footer a {
     <p>
         Transform raw data into meaningful insights
         using artificial intelligence.
+
         Explore SQL, Excel, Python, Power BI,
         statistical analysis, visualization,
         and automated reporting.
     </p>
 
-    <a class="button"
-       href="https://udify.app/agent/1OoEOYt5QECvBkUW"
-       target="_blank"
-       rel="noopener noreferrer">
-       🚀 Launch AeroInsight AI
+    <a class="button" href="#chat">
+        🚀 Launch AeroInsight AI
     </a>
 
-    <a class="button"
-       href="#chat">
-       💬 Try AI Chat
+    <a class="button" href="#chat">
+        💬 Try AI Chat
     </a>
 
 </div>
+
+
+<!-- ABOUT SECTION -->
 
 <section id="about">
 
-<h2>About AeroInsight AI</h2>
+    <h2>About AeroInsight AI</h2>
 
-<div class="about">
+    <div class="about">
 
-<p>
-AeroInsight AI is an AI-powered data analytics assistant
-developed using the Dify platform.
-</p>
+        <p>
+            AeroInsight AI is an AI-powered
+            data analytics assistant developed
+            using the Dify platform.
+        </p>
 
-<p>
-The project supports analytical workflows involving
-SQL query generation, data cleaning,
-exploratory data analysis,
-business intelligence,
-and professional reporting.
-</p>
+        <p>
+            The project supports analytical workflows
+            involving SQL query generation,
+            data cleaning, exploratory data analysis,
+            business intelligence,
+            and professional reporting.
+        </p>
 
-<p>
-Originally tested using a synthetic aviation dataset,
-AeroInsight AI aims to make data analysis
-more accessible to students, analysts,
-and business professionals.
-</p>
+        <p>
+            Originally tested using a synthetic
+            aviation dataset, AeroInsight AI aims
+            to make data analysis more accessible
+            to students, analysts,
+            and business professionals.
+        </p>
 
-</div>
+    </div>
+
+    <img
+        class="section-image"
+        src="aeroinsight-about.png"
+        alt="Aviation data analytics dashboard">
 
 </section>
+
+
+<!-- CORE CAPABILITIES -->
 
 <section id="features">
 
-<h2>Core Capabilities</h2>
+    <h2>Core Capabilities</h2>
 
-<div class="features">
+    <img
+        class="section-image"
+        src="aeroinsight-features.png"
+        alt="SQL Excel Python Power BI and Data Visualization">
 
-<div class="card">
-<h3>SQL Analysis</h3>
-<p>
-Generate SQL queries, understand database operations,
-debug queries, and explore analytical SQL techniques.
-</p>
-</div>
+    <div class="features">
 
-<div class="card">
-<h3>Excel Analytics</h3>
-<p>
-Analyze datasets, calculate KPIs,
-generate formulas, and create analytical workbooks.
-</p>
-</div>
+        <div class="card">
+            <h3>SQL Analysis</h3>
+            <p>
+                Generate SQL queries,
+                understand database operations,
+                debug queries,
+                and explore analytical techniques.
+            </p>
+        </div>
 
-<div class="card">
-<h3>Python & Pandas</h3>
-<p>
-Perform data cleaning, exploratory analysis,
-statistical calculations, and data processing.
-</p>
-</div>
+        <div class="card">
+            <h3>Excel Analytics</h3>
+            <p>
+                Analyze datasets,
+                calculate KPIs,
+                generate formulas,
+                and create analytical workbooks.
+            </p>
+        </div>
 
-<div class="card">
-<h3>Power BI</h3>
-<p>
-Receive DAX assistance,
-dashboard recommendations,
-and business intelligence guidance.
-</p>
-</div>
+        <div class="card">
+            <h3>Python & Pandas</h3>
+            <p>
+                Perform data cleaning,
+                exploratory analysis,
+                statistical calculations,
+                and data processing.
+            </p>
+        </div>
 
-<div class="card">
-<h3>Data Visualization</h3>
-<p>
-Create charts and explore business trends
-using Python and Matplotlib.
-</p>
-</div>
+        <div class="card">
+            <h3>Power BI</h3>
+            <p>
+                Receive DAX assistance,
+                dashboard recommendations,
+                and business intelligence guidance.
+            </p>
+        </div>
 
-<div class="card">
-<h3>Analytical Reporting</h3>
-<p>
-Generate PDF reports,
-Excel analysis workbooks,
-and business performance summaries.
-</p>
-</div>
+        <div class="card">
+            <h3>Data Visualization</h3>
+            <p>
+                Explore business trends
+                and create charts
+                using Python and Matplotlib.
+            </p>
+        </div>
 
-</div>
+        <div class="card">
+            <h3>Analytical Reporting</h3>
+            <p>
+                Generate PDF reports,
+                Excel analysis workbooks,
+                and business performance summaries.
+            </p>
+        </div>
+
+    </div>
 
 </section>
+
+
+<!-- AI CHAT -->
 
 <section id="chat">
 
-<h2>Try AeroInsight AI</h2>
+    <h2>Try AeroInsight AI</h2>
 
-<p style="text-align:center;">
-Interact with the AI-powered data analyst below.
-</p>
+    <p style="text-align:center;">
+        Interact with the AI-powered data analyst below.
+    </p>
 
-<div class="chat-container">
+    <div class="chat-container">
 
-<iframe
-    src="https://udify.app/agent/1OoEOYt5QECvBkUW"
-    title="AeroInsight AI Chat"
-    loading="lazy">
-</iframe>
+        <iframe
+            src="https://udify.app/agent/1OoEOYt5QECvBkUW"
+            title="AeroInsight AI Chat"
+            loading="lazy">
+        </iframe>
 
-</div>
+    </div>
 
-<p style="text-align:center;">
-If the embedded chat does not load,
-use the button below.
-</p>
+    <p style="text-align:center;">
+        Having trouble loading the AI chat?
+        Open AeroInsight AI directly using
+        the backup button below.
+    </p>
 
-<div style="text-align:center;">
+    <div style="text-align:center;">
 
-<a class="button"
-href="https://udify.app/agent/1OoEOYt5QECvBkUW"
-target="_blank"
-rel="noopener noreferrer">
-Open AI Agent
-</a>
+        <a
+            class="button"
+            href="https://udify.app/agent/1OoEOYt5QECvBkUW"
+            target="_blank"
+            rel="noopener noreferrer">
 
-</div>
+            Open AI Agent in New Tab ↗
+
+        </a>
+
+    </div>
 
 </section>
+
+
+<!-- DEVELOPER -->
 
 <section id="developer">
 
-<h2>Developer</h2>
+    <h2>Developer</h2>
 
-<div class="about">
+    <div class="about">
 
-<h3>R. Kabithish</h3>
+        <h3>R. Kabithish</h3>
 
-<p>
-MBA Aviation Management Student |
-Data Analytics Enthusiast
-</p>
+        <p>
+            MBA Aviation Management Student |
+            Data Analytics Enthusiast
+        </p>
 
-<p>
-Interested in aviation business intelligence,
-SQL, Excel, Power BI,
-Python, and AI-powered analytics.
-</p>
+        <p>
+            Interested in aviation business intelligence,
+            SQL, Excel, Power BI,
+            Python, and AI-powered analytics.
+        </p>
 
-<a class="button"
-href="https://github.com/kabixp2005-rex/Aero-Insight-AI-Data-Analyst"
-target="_blank"
-rel="noopener noreferrer">
-View GitHub Project
-</a>
+        <a
+            class="button"
+            href="https://github.com/kabixp2005-rex/Aero-Insight-AI-Data-Analyst"
+            target="_blank"
+            rel="noopener noreferrer">
 
-</div>
+            View GitHub Project
+
+        </a>
+
+    </div>
 
 </section>
 
+
+<!-- FOOTER -->
+
 <footer>
 
-<p>
-© 2026 AeroInsight AI | Developed by R. Kabithish
-</p>
+    <p>
+        © 2026 AeroInsight AI |
+        Developed by R. Kabithish
+    </p>
 
-<p>
-An independent AI and data analytics portfolio project.
-</p>
+    <p>
+        An independent AI and data analytics
+        portfolio project.
+    </p>
 
-<p>
-Powered by Dify AI
-</p>
+    <p>
+        Powered by Dify AI
+    </p>
+
+    <p>
+        Visuals in this website were generated
+        with Microsoft Copilot.
+    </p>
 
 </footer>
 
